@@ -13,7 +13,7 @@ jsonpatch==1.32
 jsonpointer==2.0
 keyboard==0.13.5
 numpy==1.25.2
-opencv-contrib-python==4.6.0.66
+opencv-contrib-python==4.11.0.86
 packaging==23.1
 pip==26.2.2
 pluggy==1.2.0

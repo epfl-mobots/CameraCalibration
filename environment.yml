@@ -8,7 +8,7 @@ dependencies:
   - jsonpatch=1.32
   - pluggy=1.2.0
   - colorama=0.4.6
-  - pip=23.2.1
+  - pip=26.2.2
   - requests=2.31.0
   - numpy=1.25.2
   - setuptools=68.0.0
@@ -34,7 +34,8 @@ dependencies:
   - wheel=0.41.1
   - cffi=1.15.1
   - shapely
+  - openssl
   - pip:
-      - opencv-contrib-python==4.6.0.66
+      - opencv-contrib-python==4.11.0.86
       - win-inet-pton==1.1.0
 prefix: /opt/miniconda3/envs/CameraCalibration

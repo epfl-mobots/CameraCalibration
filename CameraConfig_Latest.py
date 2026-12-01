@@ -28,8 +28,9 @@ IdealFrame_marker_list = [
     ]
 
 # Load Aruco detector
-parameters = cv2.aruco.DetectorParameters_create()
-aruco_dict = cv2.aruco.Dictionary_get(cv2.aruco.DICT_4X4_50)
+parameters = cv2.aruco.DetectorParameters()
+aruco_dict = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
+detector = cv2.aruco.ArucoDetector(aruco_dict, parameters)
 
 # Load Object Detector
 detector = HomogeneousBgDetector()
@@ -129,7 +130,7 @@ def ReadMarkers(img):
     marker_list = []
 
     # Detect Aruco markers
-    marker_corners, ids, _ = cv2.aruco.detectMarkers(img, aruco_dict, parameters=parameters)
+    marker_corners, ids, _ = detector.detectMarkers(img)
     
     if ids is not None:
         for i, corners in enumerate(marker_corners):

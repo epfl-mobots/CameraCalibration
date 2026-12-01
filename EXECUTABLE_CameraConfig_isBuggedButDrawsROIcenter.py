@@ -7,8 +7,9 @@ import sys
 from object_detector import *
 
 # Load Aruco detector
-parameters = cv2.aruco.DetectorParameters_create()
-aruco_dict = cv2.aruco.Dictionary_get(cv2.aruco.DICT_5X5_50)
+parameters = cv2.aruco.DetectorParameters()
+aruco_dict = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_5X5_50)
+detector = cv2.aruco.ArucoDetector(aruco_dict, parameters)
 
 # Load Object Detector
 detector = HomogeneousBgDetector()
@@ -64,7 +65,7 @@ def read_markers():
     marker_list = []
 
     # Detect Aruco markers
-    corners, ids, _ = cv2.aruco.detectMarkers(img, aruco_dict, parameters=parameters)
+    corners, ids, _ = detector.detectMarkers(img)
     print("WentThroughDetection")
 
     if ids is not None:
