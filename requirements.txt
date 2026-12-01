@@ -9,7 +9,7 @@ conda==24.11.3
 conda-libmamba-solver==24.9.0
 conda-package-handling==2.2.0
 conda_package_streaming==0.9.0
-cryptography==48.0.1
+cryptography==50.0.2
 distro==1.9.0
 frozendict==2.5.0
 idna==3.20
@@ -29,7 +29,7 @@ pycparser==3.12
 pyobjc-core==9.2
 pyobjc-framework-Cocoa==9.2
 pyobjc-framework-Quartz==9.2
-pyOpenSSL==26.2.0
+pyOpenSSL==26.4.0
 PySocks==1.7.1
 requests==2.34.2
 ruamel.yaml==0.17.21
